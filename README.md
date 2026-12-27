@@ -124,17 +124,75 @@ The Developers Arena
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=RahulRaushan1&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+### 🚀 Developer Statistics
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RahulRaushan1&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RahulRaushan1&theme=github_dark" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=RahulRaushan1&theme=github_dark&utcOffset=5.5" />
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=RahulRaushan1&theme=tokyonight&hide_border=true" />
+### 💻 Language Distribution
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RahulRaushan1&theme=github_dark" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=RahulRaushan1&theme=github_dark" />
+
+<br/><br/>
+
+### 📈 Contribution Activity
+
+<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=RahulRaushan1&theme=github_dark" />
+
+<br/><br/>
+
+### 🔥 Contribution Streak
+
+<img width="70%" src="https://streak-stats.demolab.com?user=RahulRaushan1&theme=github-dark-blue&hide_border=true&border_radius=10" />
+
+<br/><br/>
+
+### 🏆 GitHub Achievements
+
+<img src="https://github-profile-trophy.screw-hand.vercel.app/?username=RahulRaushan1&theme=algolia&no-frame=true&row=1&column=6" />
+
+<br/><br/>
+
+## 🌟 PROFILE OVERVIEW
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=RahulRaushan1&label=PROFILE+VIEWS&color=6C63FF&style=for-the-badge" />
+
+<br/><br/>
+
+| 💼 Professional Role | 🛠️ Specialization |
+|:---:|:---:|
+| Java Full Stack Developer | Backend Development |
+
+| 💻 Primary Language | 🎨 Frontend |
+|:---:|:---:|
+| Java | React.js |
+
+<br/>
+
 
 </div>
 
 ---
+## 💻 MY CODING PROFILES
+
+[![GitHub](https://img.shields.io/badge/GitHub-Explore%20Repositories-181717?style=for-the-badge&logo=github)](https://github.com/RahulRaushan1)
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-Solve%20Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/RahulRaushan1/)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/rahulraushan1/)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rahul-raushan-portfolio.netlify.app/)
+<br/><br/>
+
+**400+ LeetCode Problems Solved | Primary Language: Java**
+
+</div>
+
 
 ## 🤝 CONNECT WITH ME
 
