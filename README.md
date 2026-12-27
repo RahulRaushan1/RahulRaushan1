@@ -1,20 +1,37 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:6C63FF&height=200&section=header&text=RAHUL%20RAUSHAN&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Java%20Full%20Stack%20Developer&descAlignY=60&descSize=19" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:6C63FF&height=220&section=header&text=RAHUL%20RAUSHAN&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Java%20Full%20Stack%20Developer&descAlignY=60&descSize=20" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=8B9DFF&center=true&vCenter=true&width=650&lines=Java+Backend+Developer;Spring+Boot+%7C+React.js+Developer;Building+Scalable+Web+Applications;Turning+Ideas+Into+Real+Projects" />
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=8B9DFF&center=true&vCenter=true&width=700&lines=Java+Backend+Developer;Spring+Boot+%7C+React.js+Developer;Building+Scalable+Web+Applications;Passionate+About+Software+Engineering" />
 
 <br/><br/>
 
 <a href="https://github.com/RahulRaushan1">
-<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
+&nbsp;&nbsp;
+
 <a href="https://www.linkedin.com/in/rahulraushan1/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
+&nbsp;&nbsp;
+
 <a href="https://rahul-raushan-portfolio.netlify.app/">
-<img src="https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=googlechrome"/>
+<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
 </a>
+
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=java,spring,react,js,mysql,git,github,docker" />
+
+<br/><br/>
+
+**🎓 B.Tech Computer Science Graduate (2026)**
+
+**💻 Java Backend & Full Stack Developer**
+
+**🚀 Building Real-World Software Applications**
 
 </div>
 
